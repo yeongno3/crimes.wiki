@@ -1,4 +1,4 @@
-# Crimes / Hate crimes against Asians (by non-Asians)
+# Crimes against Asians (by non-Asians)
 _A "hate crime" describes a criminal act committed in whole, or in part, because of the victim's actual or perceived race or ethnicity. The bias need not be the only motivation. Hateful words, or epithets, are not required._
 
 ## Africa
