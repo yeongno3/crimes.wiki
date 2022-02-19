@@ -1,6 +1,6 @@
-_A crime is an illegal act for which someone can be punished by the government._
+> _A crime is an illegal act for which someone can be punished by the government._
 
-_A "hate crime" describes a criminal act committed in whole, or in part, because of the victim's actual or perceived race or ethnicity. The bias need not be the only motivation. Hateful words, or epithets, are not required._
+> _A "hate crime" describes a criminal act committed in whole, or in part, because of the victim's actual or perceived race or ethnicity. The bias need not be the only motivation. Hateful words, or epithets, are not required._
 
 ## Africa
 * On Oct 4, 2021, [three Chinese nationals](https://apnews.com/article/98514364d8f94da2843eef4d790423e1) was killed and three others wounded in an attack by community members angry about the disappearance of their youth leader. The Chinese nationals were employees of a mining company in Sosso-Nakombo (Central African Republic), and were killed by crowds while waiting at the gendarmerie as part of an investigation into the disappearance.
