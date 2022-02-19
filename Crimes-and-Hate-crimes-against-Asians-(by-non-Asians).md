@@ -3,6 +3,8 @@ _A crime is an illegal act for which someone can be punished by the government._
 _A "hate crime" describes a criminal act committed in whole, or in part, because of the victim's actual or perceived race or ethnicity. The bias need not be the only motivation. Hateful words, or epithets, are not required._
 
 ## Africa
+* On Oct 4, 2021, [three Chinese nationals](https://apnews.com/article/98514364d8f94da2843eef4d790423e1) was killed and three others wounded in an attack by community members angry about the disappearance of their youth leader. The Chinese nationals were employees of a mining company in Sosso-Nakombo (Central African Republic), and were killed by crowds while waiting at the gendarmerie as part of an investigation into the disappearance.
+* On Jan 12, 1964, over [over 20,000 Arabs and South Asians](https://www.asian-dawn.com/2020/12/01/the-zanzibar-asian-massacre-nearly-57-years-later/) were viciously murdered in Zanzibar for simply being Arab or South Asian. Witnesses saw the bloody bodies of men lying by the side of the road. Some had been mutilated, their genitals stuffed into their mouths. The genocide lasted months.
 
 ## Asia
 * On May 30, 2021, A US Forces Korea service member assaulted [three South Korean men](http://www.koreaherald.com/view.php?ud=20210530000229). The staff sergeant (34), stationed with the Eighth Army in Pyeongtaek, was apprehended by police in Itaewon and transferred to the military police. The soldier punched a man in the face and knocked another man from his motorbike before assaulting him further. Minutes later, he punched a third man in his 30s who came after him.
