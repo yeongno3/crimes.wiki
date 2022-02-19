@@ -1,4 +1,6 @@
-_A "hate crime" describes a criminal act committed in whole, or in part, because of the victim's actual or perceived race or ethnicity. The bias need not be the only motivation. Hateful words, or epithets, are not required._
+_A crime is an illegal act for which someone can be punished by the government.
+
+A "hate crime" describes a criminal act committed in whole, or in part, because of the victim's actual or perceived race or ethnicity. The bias need not be the only motivation. Hateful words, or epithets, are not required._
 
 ## Africa
 
